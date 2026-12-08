@@ -162,18 +162,18 @@ async function fazerCadastro() {
         return;
     }
 
-    const { data, error } = await clienteSupabase.auth.signUp({
-        email: email,
-        password: senha,
-        options: {
-            data: {
-                options: {
-                    data: { nome: nome },
-                    emailRedirectTo: "https://andersonpajeu-dev.github.io/Conect-Eventos/"
-}
-            }
-        }
-    });
+    
+const { data, error } = await clienteSupabase.auth.signUp({
+    email: email,
+    password: senha,
+    options: {
+        data: {
+            nome: nome,
+            name: nome
+        },
+        emailRedirectTo: "https://andersonpajeu-dev.github.io/Conect-Eventos/"
+    }
+});
 
     if (error) {
         alert("Erro no cadastro: " + error.message);
