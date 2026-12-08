@@ -240,3 +240,15 @@ footer {
 .btn-inscrever:hover {
     background: green;
 }
+
+.imagem-evento {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.card-evento {
+    overflow: hidden;
+}

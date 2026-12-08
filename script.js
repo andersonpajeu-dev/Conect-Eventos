@@ -13,6 +13,7 @@ let indiceEventoSelecionado = null;
 
 const listaEventos = document.getElementById("lista-eventos");
 
+
 async function carregarEventos() {
     listaEventos.innerHTML = "<p>Carregando eventos...</p>";
 
@@ -42,6 +43,13 @@ async function carregarEventos() {
 
         listaEventos.innerHTML += `
             <div class="card-evento">
+                <img
+                    class="imagem-evento"
+                    src="${evento.imagem_url || 'https://placehold.co/600x350?text=Conect+Eventos'}"
+                    alt="Imagem do evento ${evento.nome}"
+                    onerror="this.src='https://placehold.co/600x350?text=Conect+Eventos'"
+                >
+
                 <span class="categoria">${evento.categoria}</span>
                 <h3>${evento.nome}</h3>
                 <p>Data: ${dataFormatada}</p>
@@ -55,6 +63,7 @@ async function carregarEventos() {
         `;
     });
 }
+
 
 function verDetalhes(indice) {
     indiceEventoSelecionado = indice;
