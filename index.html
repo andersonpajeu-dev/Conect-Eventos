@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conect Eventos | IF Sertão-PE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h2>Conect <span>Eventos</span></h2>
+            <p>IF Sertão-PE</p>
+        </div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#eventos">Eventos</a>
+            <a href="#sobre">Sobre</a>
+        </nav>
+
+        <div class="acoes" id="acoes-visitante">
+            <button class="btn-login" onclick="abrirLogin()">Entrar</button>
+            <button class="btn-cadastro" onclick="abrirCadastro()">Cadastrar</button>
+        </div>
+        <div class="acoes" id="acoes-aluno" style="display: none;">
+            <button onclick="abrirMinhaConta()">Minha conta</button>
+            <button onclick="fazerLogout()">Sair</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="inicio" id="inicio">
+            <div class="conteudo">
+                <span class="destaque">IF Sertão-PE</span>
+                <h1>Conectando pessoas a novas oportunidades.</h1>
+                <p>
+                    Descubra cursos, palestras, oficinas e eventos
+                    que transformam conhecimento em oportunidades.
+                </p>
+                <a href="#eventos" class="btn-principal">Explorar eventos</a>
+            </div>
+        </section>
+
+        <section class="eventos" id="eventos">
+            <h2>Eventos disponíveis</h2>
+            <p>Confira as próximas atividades do nosso campus.</p>
+
+            <div id="lista-eventos" class="lista-eventos"></div>
+        </section>
+
+        <section class="sobre" id="sobre">
+            <h2>Sobre o Conect Eventos</h2>
+            <p>
+                Uma plataforma para divulgar eventos acadêmicos
+                e facilitar as inscrições dos estudantes.
+            </p>
+        </section>
+
+<div id="modal-evento" class="modal">
+    <div class="modal-conteudo">
+        <button class="fechar-modal" onclick="fecharDetalhes()">X</button>
+
+        <span id="modal-categoria" class="categoria"></span>
+
+        <h2 id="modal-nome"></h2>
+
+        <p id="modal-data"></p>
+        <p id="modal-local"></p>
+        <p id="modal-vagas"></p>
+
+        <div class="descricao-evento">
+            <h3>Sobre o evento</h3>
+            <p id="modal-descricao"></p>
+        </div>
+        <div class="form-inscricao">
+    <h3>Faça sua inscrição</h3>
+
+    <input
+        type="text"
+        id="nome-aluno"
+        placeholder="Digite seu nome completo"
+    >
+
+    <input
+        type="email"
+        id="email-aluno"
+        placeholder="Digite seu e-mail"
+    >
+
+    <button class="btn-inscrever" onclick="inscreverEvento()">
+        Confirmar inscrição
+    </button>
+</div>
+    </div>
+</div>
+
+    </main>
+    <div id="modal-login" class="modal">
+    <div class="modal-conteudo">
+        <button class="fechar-modal" onclick="fecharLogin()">X</button>
+
+        <h2>Entrar na conta</h2>
+
+        <input type="email" id="email-login" placeholder="Seu e-mail">
+        <input type="password" id="senha-login" placeholder="Sua senha">
+
+        <button onclick="fazerLogin()">Entrar</button>
+    </div>
+</div>
+
+<div id="modal-cadastro" class="modal">
+    <div class="modal-conteudo">
+        <button class="fechar-modal" onclick="fecharCadastro()">X</button>
+
+        <h2>Criar conta</h2>
+
+        <input type="text" id="nome-cadastro" placeholder="Nome completo">
+        <input type="email" id="email-cadastro" placeholder="Seu e-mail">
+        <input type="password" id="senha-cadastro" placeholder="Crie uma senha">
+
+        <button onclick="fazerCadastro()">Cadastrar</button>
+    </div>
+</div>
+
+<div id="modal-conta" class="modal">
+    <div class="modal-conteudo">
+        <button class="fechar-modal" onclick="fecharMinhaConta()">X</button>
+
+        <h2>Minha Conta</h2>
+
+        <p><strong>Nome:</strong> <span id="conta-nome"></span></p>
+        <p><strong>E-mail:</strong> <span id="conta-email"></span></p>
+
+        <button onclick="abrirMinhasInscricoes()">Minhas inscrições</button>
+
+        <div id="lista-minhas-inscricoes">
+            <p>Suas inscrições aparecerão aqui.</p>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+    <footer>
+        <p>Conect Eventos | IF Sertão-PE</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+</html>

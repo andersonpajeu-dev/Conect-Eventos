@@ -1,0 +1,242 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F4F8ED;
+    color: #2B2C2B;
+}
+
+header {
+    background: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo h2 {
+    color: #5D9000;
+}
+
+.logo span {
+    color: #EC3337;
+}
+
+.logo p {
+    font-size: 12px;
+    color: #666;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #7ABA05;
+}
+
+.acoes {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-login {
+    background: #EDF5E3;
+    color: #5D9000;
+}
+
+.btn-cadastro {
+    background: #7ABA05;
+    color: white;
+}
+
+.inicio {
+    min-height: 420px;
+    padding: 90px 7%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, #E5F0D7, #F4F8ED);
+}
+
+.conteudo {
+    max-width: 650px;
+}
+
+.destaque {
+    color: #EC3337;
+    font-weight: bold;
+}
+
+.inicio h1 {
+    font-size: 42px;
+    margin: 18px 0;
+    color: #315000;
+}
+
+.inicio p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 28px;
+}
+
+.btn-principal {
+    display: inline-block;
+    background: #7ABA05;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-principal:hover,
+.btn-cadastro:hover {
+    background: #5D9000;
+}
+
+.eventos {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.eventos h2,
+.sobre h2 {
+    color: #315000;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.eventos > p,
+.sobre p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.lista-eventos {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.sobre {
+    padding: 60px 7%;
+    text-align: center;
+    background: #E5F0D7;
+}
+
+footer {
+    background: #315000;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .inicio h1 {
+        font-size: 32px;
+    }
+
+    .acoes {
+        justify-content: center;
+    }
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.modal-conteudo {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 15px;
+    position: relative;
+}
+
+.fechar-modal {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #F8D5D5;
+    color: #EC3337;
+}
+
+.modal-conteudo h2 {
+    color: #315000;
+    margin: 20px 0;
+}
+
+.modal-conteudo p {
+    margin: 12px 0;
+    color: #555;
+    line-height: 1.5;
+}
+
+.descricao-evento {
+    background: #F4F8ED;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.descricao-evento h3 {
+    color: #5D9000;
+    margin-bottom: 10px;
+}
+
+.modal-conteudo .btn-inscrever {
+    width: 100%;
+    padding: 14px;
+}
+.btn-inscrever {
+    background: green;
+    color: white;
+    margin-top: 12px;
+}
+.btn-inscrever:hover {
+    background: green;
+}
