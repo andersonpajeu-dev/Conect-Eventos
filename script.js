@@ -160,7 +160,7 @@ async function fazerCadastro() {
             data: {
                 options: {
                     data: { nome: nome },
-                    emailRedirectTo: "https://andersonpajeu-dev.github.io/Connect-Eventos/"
+                    emailRedirectTo: "https://andersonpajeu-dev.github.io/Conect-Eventos/"
 }
             }
         }
