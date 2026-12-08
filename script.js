@@ -158,7 +158,10 @@ async function fazerCadastro() {
         password: senha,
         options: {
             data: {
-                nome: nome
+                options: {
+                    data: { nome: nome },
+                    emailRedirectTo: "https://andersonpajeu-dev.github.io/Connect-Eventos/"
+}
             }
         }
     });
